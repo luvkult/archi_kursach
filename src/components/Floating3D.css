@@ -1,0 +1,51 @@
+.floating-3d {
+  position: absolute;
+  pointer-events: none;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+.floating-3d-cube {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, rgba(45, 134, 89, 0.2), rgba(244, 162, 97, 0.2));
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  box-shadow: 
+    0 10px 30px rgba(45, 134, 89, 0.15),
+    inset 0 0 20px rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.floating-3d-sphere {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(244, 162, 97, 0.3), rgba(45, 134, 89, 0.2));
+  backdrop-filter: blur(10px);
+  box-shadow: 
+    0 8px 25px rgba(244, 162, 97, 0.2),
+    inset -10px -10px 20px rgba(0, 0, 0, 0.1),
+    inset 10px 10px 20px rgba(255, 255, 255, 0.1);
+}
+
+.floating-3d-pyramid {
+  width: 0;
+  height: 0;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-bottom: 50px solid rgba(45, 134, 89, 0.25);
+  filter: drop-shadow(0 10px 20px rgba(45, 134, 89, 0.2));
+}
+
+@media (max-width: 968px) {
+  .floating-3d {
+    display: none !important;
+  }
+}
+
+
+
+
+
+
